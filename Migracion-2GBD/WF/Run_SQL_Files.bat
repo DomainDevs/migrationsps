@@ -1,0 +1,1 @@
+for %%G in (*.sql) do sqlcmd /S AVSASRVDB /d MUNDIAL_ESA_DES -U sa -P s3cadm$1 -i"%%G"

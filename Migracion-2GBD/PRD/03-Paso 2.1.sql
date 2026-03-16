@@ -1,0 +1,50 @@
+set nocount on
+GO
+--Catalogos
+
+select * into wfmaseg_header from maseg_header
+select * into wfmaseg_prod from maseg_prod
+select * into wfmgerente_comis from mgerente_comis
+select * into wftramo from tramo
+select * into wftramo_anulacion from tramo_anulacion
+select * into wftramo_clausulas from tramo_clausulas
+select * into wftramo_impuestos from tramo_impuestos
+select * into wftramo_mcia from tramo_mcia
+select * into wftramo_suc from tramo_suc
+select * into wfmpersona_conducto from mpersona_conducto
+select * into wftramo_suc_stro from tramo_suc_stro
+select * into wfmaseg_representante from maseg_representante
+select * into wftparam_fec_emi_hist from tparam_fec_emi_hist
+select * into wfmagente_comision from magente_comision
+select * into wfmaseg_socio from maseg_socio
+select * into wftparam_sie_deduc from tparam_sie_deduc
+select * into wftparam_vc from tparam_vc
+select * into wfmagente_comision_20171129 from magente_comision_20171129
+select * into wftparam_vigencia from tparam_vigencia
+select * into wftabona from tabona
+select * into wfmaseg_PEP from maseg_PEP
+select * into wftparametro from tparametro
+select * into wftparametro_reas from tparametro_reas
+select * into wftparametros_mult_salario from tparametros_mult_salario
+select * into wftactividad from tactividad
+select * into wfmagente_comis_comercial_201806 from magente_comis_comercial_201806
+select * into wftactividad_economica from tactividad_economica
+select * into wfmagente_comision_201806 from magente_comision_201806
+select * into wfmpersona_cuentas_bancarias from mpersona_cuentas_bancarias
+select * into wfmagente_comis_comercial from magente_comis_comercial
+select * into wfmpersona from mpersona
+select * into wfmtercero from mtercero
+select * into wfmpersona_actividad from mpersona_actividad
+select * into wfmpersona_dir from mpersona_dir
+select * into wfmpersona_impuesto from mpersona_impuesto
+select * into wfmagente from magente
+select * into wfmpersona_telef from mpersona_telef
+select * into wfmagente_op from magente_op
+select * into wftparametro_radicacion_gm from tparametro_radicacion_gm
+select * into wfmagente_ramo from magente_ramo
+select * into wfmaseg_junta from maseg_junta
+select * into wfmpres from mpres
+select * into wfmagente_saldo from magente_saldo
+select * into wfmpres_cpto from mpres_cpto
+select * into wfmaseg_ccosto from maseg_ccosto
+select * into wfmaseg_conducto from maseg_conducto
